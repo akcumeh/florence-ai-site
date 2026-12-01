@@ -1,3 +1,26 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "redirects": [
+    {
+      "source": "/terms",
+      "destination": "https://docs.google.com/document/d/1iEx_lc2r3acrwa47Ug292TbYVXvo1Dxw6YCnInvpgyQ",
+      "permanent": false
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "https://docs.google.com/document/d/1iEx_lc2r3acrwa47Ug292TbYVXvo1Dxw6YCnInvpgyQ",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ],
+  "rewrites": [{ "source": "/((?!assets/).*)", "destination": "/index.html" }]
 }

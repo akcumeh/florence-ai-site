@@ -55,6 +55,11 @@ describe('Footer', () => {
         for (const name of ['How it works', 'FAQ', 'WhatsApp', 'Telegram']) {
             expect(screen.getByRole('link', { name })).toBeInTheDocument();
         }
+        expect(screen.getByRole('link', { name: 'Privacy' })).toHaveAttribute(
+            'href',
+            'https://myflorence.site/privacy-policy'
+        );
+        expect(screen.getByRole('link', { name: 'Terms' })).toHaveAttribute('href', 'https://myflorence.site/terms');
         expect(screen.getByText('© 2026 Florence AI Limited')).toBeInTheDocument();
         expect(screen.queryByText(/RC/)).not.toBeInTheDocument();
     });

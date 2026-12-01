@@ -2,6 +2,8 @@ export const links = {
     telegram: 'https://t.me/FlorenceAIBot',
     whatsapp: 'https://wa.me/message/PVXH2K3TDYTGP1',
     whatsappPrep: 'https://wa.me/message/SR25SMDIVBKQD1',
+    privacy: 'https://myflorence.site/privacy-policy',
+    terms: 'https://myflorence.site/terms',
 };
 
 export const appUrl = String(import.meta.env?.VITE_APP_URL ?? '').replace(/\/+$/, '');

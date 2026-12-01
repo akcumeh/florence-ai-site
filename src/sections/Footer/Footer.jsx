@@ -17,8 +17,12 @@ const Footer = () => (
                 Telegram
             </a>
             <span className={styles.break} aria-hidden="true" />
-            <a aria-disabled="true">Privacy</a>
-            <a aria-disabled="true">Terms</a>
+            <a href={links.privacy} target="_blank" rel="noopener noreferrer">
+                Privacy
+            </a>
+            <a href={links.terms} target="_blank" rel="noopener noreferrer">
+                Terms
+            </a>
         </nav>
         <p className={styles.copy}>© 2026 Florence AI Limited</p>
     </footer>
