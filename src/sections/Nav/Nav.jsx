@@ -32,7 +32,7 @@ const Nav = ({ appUrl = defaultAppUrl }) => {
                     </a>
                 ))}
                 {appUrl ? (
-                    <a href={`${appUrl}/`} className={styles.login}>
+                    <a href={`${appUrl}/signin`} className={styles.login}>
                         Log in
                     </a>
                 ) : (
@@ -48,7 +48,7 @@ const Nav = ({ appUrl = defaultAppUrl }) => {
             </nav>
             <div className={styles.mobile}>
                 {appUrl ? (
-                    <a href={`${appUrl}/`} className={styles.login}>
+                    <a href={`${appUrl}/signin`} className={styles.login}>
                         Log in
                     </a>
                 ) : null}

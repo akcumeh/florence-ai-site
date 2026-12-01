@@ -55,7 +55,7 @@ describe('Nav', () => {
         const { unmount } = renderWithProviders(<Nav appUrl="https://app.myflorence.site" />);
         expect(screen.getAllByRole('link', { name: 'Log in' })[0]).toHaveAttribute(
             'href',
-            'https://app.myflorence.site/'
+            'https://app.myflorence.site/signin'
         );
         unmount();
         renderWithProviders(<Nav appUrl="" />);

@@ -41,13 +41,11 @@ describe('FAQ', () => {
 });
 
 describe('Final ask', () => {
-    it('shows the Ask bar when the app is live and chat buttons otherwise', () => {
-        const { unmount } = renderWithProviders(<FinalAsk appUrl="https://app.myflorence.site" />);
+    it('offers WhatsApp and Telegram', () => {
+        renderWithProviders(<FinalAsk />);
         expect(screen.getByRole('heading', { name: 'Start with one question.' })).toBeInTheDocument();
-        expect(screen.getByLabelText('Ask Florence a question')).toBeInTheDocument();
-        unmount();
-        renderWithProviders(<FinalAsk appUrl="" />);
         expect(screen.getByRole('link', { name: 'Ask on WhatsApp' })).toBeInTheDocument();
+        expect(screen.queryByLabelText('Ask Florence a question')).not.toBeInTheDocument();
     });
 });
 
